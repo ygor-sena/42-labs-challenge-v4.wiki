@@ -10,7 +10,7 @@ Dentro da pasta raiz do projeto, a estruturação dos diretórios é tal como se
   - `dec_prog` -> contém todos os arquivos relacionados à implementação do decoder 
   - `enc_prog` -> contém todos os arquivos relacionados à implementação do encoder
   - `huffman_zip` -> contém a implementação do algorimo de huffman. Para adicionar outro algoritmo, basta adicionar uma nova pasta com as funções deste.
-  - `ipc` --> contém todos os arquivos relacionados à manipulação de semáforos e uso de memória compartilhada
+  - `ipc` -> contém todos os arquivos relacionados à manipulação de semáforos e uso de memória compartilhada
 
 Abaixo, um exemplo de como consta o resumo técnico da implementação da função `send_freq_table`, localizada no arquivo `enc_sections.c`, dentro do diretório `enc_prog`:
 
