@@ -1,9 +1,9 @@
 Referências:
 
 - Livros consultados:
-  - CORMEN et all. "Greedy algorithms". Introduction to Algorithms. 4th edition. Cap. 15
+  - CORMEN et all. "Greedy algorithms". Introduction to Algorithms. 4th edition. Cap. 15.
   - KERRISH, Michael. The Linux Programming Interface. Cap. 53 e 54
-  - SEDGEWICK, Robert; WAYNE, Kevin. Algorithms, 4th Edition-Addison-Wesley, 2014. Section 5.5
+  - SEDGEWICK, Robert; WAYNE, Kevin. Algorithms, 4th Edition, Addison-Wesley, 2014. Section 5.5.
 
 - Sobre memória compartilhada POSIX: https://man7.org/tlpi/code/index.html
 
