@@ -4,13 +4,13 @@ Olá! Esta `Wiki` contém mais algumas informações sobre o projeto desenvolvim
 
 Dentro da pasta raiz do projeto, a estruturação dos diretórios é tal como se segue:
 
-- `include` -> contém os cabeçalhos do projetos, bem como uma descrição básica do uso das funções implementadas
+- `include` → contém os cabeçalhos do projetos, bem como uma descrição básica do uso das funções implementadas
 - `src`
-  - `data_operations` -> implementação das funções que realizam manipulações em arquivos e texto
-  - `dec_prog` -> contém todos os arquivos relacionados à implementação do decoder 
-  - `enc_prog` -> contém todos os arquivos relacionados à implementação do encoder
-  - `huffman_zip` -> contém a implementação do algorimo de huffman. Para adicionar outro algoritmo, basta adicionar uma nova pasta com as funções deste.
-  - `ipc` -> contém todos os arquivos relacionados à manipulação de semáforos e uso de memória compartilhada
+  - `data_operations` → implementação das funções que realizam manipulações em arquivos e texto
+  - `dec_prog` → contém todos os arquivos relacionados à implementação do decoder 
+  - `enc_prog` → contém todos os arquivos relacionados à implementação do encoder
+  - `huffman_zip` → contém a implementação do algorimo de huffman. Para adicionar outro algoritmo, basta adicionar uma nova pasta com as funções deste.
+  - `ipc` → contém todos os arquivos relacionados à manipulação de semáforos e uso de memória compartilhada
 
 Abaixo, um exemplo de como consta o resumo técnico da implementação da função `send_freq_table`, localizada no arquivo `enc_sections.c`, dentro do diretório `enc_prog`:
 
