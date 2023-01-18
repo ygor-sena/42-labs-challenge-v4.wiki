@@ -4,8 +4,8 @@ Olá! Esta `Wiki` contém mais algumas informações sobre o projeto desenvolvim
 
 Dentro da pasta raiz do projeto, a estruturação dos diretórios é tal como se segue:
 
+- `include` --> contém os cabeçalhos do projetos, bem como uma descrição básica do uso das funções implementadas
 - `src`
-  - `include` --> contém os cabeçalhos do projetos, bem como uma descrição básica do uso das funções implementadas
   - `data_operations` -> implementação das funções que realizam manipulações em arquivos e texto
   - `dec_prog` -> contém todos os arquivos relacionados à implementação do decoder 
   - `enc_prog` -> contém todos os arquivos relacionados à implementação do encoder
