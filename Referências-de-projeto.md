@@ -8,7 +8,7 @@ Referências:
 - Sobre memória compartilhada POSIX: https://man7.org/tlpi/code/index.html
 
 - Sobre algoritmos de criptografia
-  - Caesar Cypher e RSA :https://www.trytoprogram.com/c-examples/c-program-to-encrypt-and-decrypt-string/#caesar
+  - Caesar Cypher e RSA: https://www.trytoprogram.com/c-examples/c-program-to-encrypt-and-decrypt-string/#caesar
 
 - Sobre tipos de algoritmos de criptografia
   - https://iq.opengenus.org/types-of-data-encoding-algorithms/
