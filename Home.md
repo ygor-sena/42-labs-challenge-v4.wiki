@@ -14,7 +14,7 @@ Dentro da pasta raiz do projeto, a estruturação dos diretórios é tal como se
 
 Abaixo, um exemplo de como consta o resumo técnico da implementação da função `send_freq_table` em `huffman.h`, localizada no arquivo `enc_sections.c`, dentro do diretório `enc_prog`:
 
-```
+```c
 /**
  * @brief This function sends to decoder program the frequency table which
  * allows the decoder program to recreate the dictionary necessary to unzip
